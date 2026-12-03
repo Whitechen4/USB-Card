@@ -2,6 +2,15 @@
 
 桌面上钉一块小窗，按**体积**把 U 盘一级目录画出来 —— 谁最占地方一眼看到。四种预设随便挑。
 
+**[⬇ 下载最新版](https://github.com/Whitechen4/USB-Card/releases/latest)**
+
+| 文件 | 说明 |
+|---|---|
+| `USBCard-Setup-*.exe` | 安装包，装到 `%LOCALAPPDATA%\USBCard`，带快捷方式 / 自启 / 卸载 |
+| `USBCard-*.exe` | 绿色版单文件，双击直接跑 |
+
+Windows 10/11 x64，免管理员。
+
 ![树图](蓝墙.png)
 
 ## 四种预设（设置里点一下换）
